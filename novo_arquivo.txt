@@ -1,0 +1,5 @@
+Este é um novo arquivo criado para a atividade prática de Gerenciamento de Configuração.
+O objetivo é testar a inclusão de novos artefatos no repositório remoto do GitHub.
+
+Data da criação: 21/06/2026
+Autor: William Lima
