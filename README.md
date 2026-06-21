@@ -1,0 +1,2 @@
+# projeto2025_GerenciamentoConfiguracao
+Projeto de Gerenciamento de Configuração Faculdade
